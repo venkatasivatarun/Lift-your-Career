@@ -1,0 +1,8 @@
+{
+  "name": "CareerLift",
+  "description": "AI-powered career development ecosystem connecting learning resources with practical skills, personalized roadmaps, project labs, and opportunities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
